@@ -404,7 +404,7 @@ function publicHome() {
       <div class="section-title"><h2>Latest News &amp; Announcements</h2><button class="text-action" data-action="card-page" data-page-target="Latest News">See all →</button></div>
       <div class="feature-grid">
         ${card('Community update', 'Important local news and announcements.')}
-        ${card('Learning & opportunity', 'New resources and opportunities to explore.')}
+        ${card('Education and opportunity', 'New resources and opportunities to explore.')}
       </div>
     </section>
     <section class="section">
@@ -610,7 +610,7 @@ function memberHome() {
     <section class="section">
       <div class="section-title"><h2>Continue where you left off</h2><button class="text-action" data-action="card-page" data-page-target="Continue Learning">View history →</button></div>
       <div class="feature-grid">
-        ${card('Your learning', 'Return to your last lesson or saved learning resource.')}
+        ${card('Last lesson', 'Return to where you left off.')}
         ${card('Saved resources', 'Books, articles and useful material saved for later.')}
         ${card('Community activity', 'Updates from your groups and organisation.')}
       </div>
@@ -657,7 +657,7 @@ function memberContinueLearning() {
       <div class="feature-grid">
         ${card('Last lesson', 'Return to where you left off.')}
         ${card('Recent activity', 'Your recent learning history.')}
-        ${card('Progress', 'Track your learning progress when supported.')}
+        ${card('Digital skills', 'Computer basics, internet safety and productivity.')}
       </div>
     </section>
   `

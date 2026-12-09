@@ -157,6 +157,24 @@ export const CATALOGUE = {
         { label: 'Entry', value: 'Free' },
       ],
     }),
+    record('events', {
+      id: 'community-learning-event',
+      title: 'Community Learning Workshop',
+      summary: 'Hands-on workshop on digital skills and local resources.',
+      image: '/images/card-learn.jpg',
+      publishedAt: '2026-11-20',
+      source: 'IGIFY Learning',
+      body: [
+        'Interactive session covering basic digital skills, finding trusted information locally, and IGIFY resources available offline.',
+        'Participants practice on provided devices or their own smartphones.',
+        'This page is demonstration content for the prototype.',
+      ],
+      meta: [
+        { label: 'When', value: 'Sample: 20 November 2026' },
+        { label: 'Where', value: 'Sample: Kundiawa community centre' },
+        { label: 'Entry', value: 'Free' },
+      ],
+    }),
   ],
 
   groups: [
@@ -174,6 +192,23 @@ export const CATALOGUE = {
       ],
       meta: [
         { label: 'Members', value: 'Sample: 84' },
+        { label: 'Access', value: 'Public to read' },
+      ],
+    }),
+    record('groups', {
+      id: 'community-learning-group',
+      title: 'Community Learning Group',
+      summary: 'A group for sharing learning resources and digital skills practice.',
+      image: '/images/card-learn.jpg',
+      publishedAt: '2026-10-15',
+      source: 'IGIFY Learning',
+      body: [
+        'Members share digital literacy tips, offline learning resources, and study groups.',
+        'Open to read; posting requires registered account and group membership.',
+        'Group activity is moderated under community rules.',
+      ],
+      meta: [
+        { label: 'Members', value: 'Sample: 28' },
         { label: 'Access', value: 'Public to read' },
       ],
     }),
@@ -248,9 +283,56 @@ export const CARD_LINKS = {
   'Saved books': { type: 'books', id: 'highlands-stories' },
   'Saved lessons': { type: 'learn', id: 'coffee-farming' },
   'Upcoming events': { type: 'events', id: 'provincial-agricultural-show' },
-  'Public group information': { type: 'groups', id: 'women-in-business' },
-  'Organisation updates': { type: 'organisations', id: 'kundiawa-health-centre' },
+
+  // Additional content cards using existing catalogue records
+  'Featured story (highlands)': { type: 'news', id: 'highlands-connectivity' },
+  'Community update (highlands)': { type: 'news', id: 'highlands-connectivity' },
+  'Learning spotlight (digital):': { type: 'learn', id: 'digital-basics' },
+  'Last lesson': { type: 'learn', id: 'coffee-farming' },
+  'Saved resources': { type: 'learn', id: 'coffee-farming' },
+
+  // Media card links
   'Radio stations': { type: 'media', id: 'radio-simbu' },
   'Television channels': { type: 'media', id: 'radio-simbu' },
+
+  // Group card links
+  'Community group information': { type: 'groups', id: 'women-in-business' },
+  'Group updates': { type: 'groups', id: 'community-learning-group' },
+  'Membership': { type: 'groups', id: 'women-in-business' },
+  'Participation': { type: 'groups', id: 'community-learning-group' },
+
+  // Public home page cards
+  'Community highlight': { type: 'groups', id: 'women-in-business' },
+  'Community trending': { type: 'groups', id: 'community-learning-group' },
+  'World trending': { type: 'news', id: 'highlands-connectivity' },
+
+  // Media card links
+  'Radio stations': { type: 'media', id: 'radio-simbu' },
+  'Television channels': { type: 'media', id: 'radio-simbu' },
+
+  // Group card links
+  'Community group information': { type: 'groups', id: 'women-in-business' },
+  'Organisation updates': { type: 'organisations', id: 'kundiawa-health-centre' },
   'Community noticeboard': { type: 'groups', id: 'women-in-business' },
+
+  // Member workspace cards
+  'Your learning': { type: 'learn', id: 'coffee-farming' },
+  'Saved resources': { type: 'learn', id: 'coffee-farming' },
+  'Community activity': { type: 'groups', id: 'women-in-business' },
+
+  // Org Admin workspace cards
+  'Pending tasks': { type: 'content', id: 'highlands-connectivity' },
+  'Recent activity': { type: 'content', id: 'kundiawa-market' },
+  'Membership summary': { type: 'organisations', id: 'kundiawa-health-centre' },
+
+  // Administrator workspace cards
+  'Dashboard': { page: 'Dashboard' },
+  'Users & Identity': { page: 'Users & Identity' },
+  'Organisations': { page: 'Organisations' },
+  'Content & Editorial': { page: 'Content & Editorial' },
+  'Community & Safety': { page: 'Community & Safety' },
+  'Modules & Services': { page: 'Modules & Services' },
+  'Appearance & Interface': { page: 'Appearance & Interface' },
+  'Platform & System': { page: 'Platform & System' },
+  'Audit & Activity': { page: 'Audit & Activity' },
 }
